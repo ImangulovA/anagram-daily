@@ -52,7 +52,14 @@ ANCHOR_DATE = date(2026, 7, 5)   # day 0 (public launch anchor)
 # playtest days BEFORE launch. date(day) = ANCHOR_DATE + day. So:
 #   day -34 -> 2026-06-01, day -1 -> 2026-07-04, day 0 -> 2026-07-05.
 FIRST_DAY = -34
-LAST_DAY = 129                    # inclusive; buffer covers FIRST_DAY..LAST_DAY
+LAST_DAY = 179                    # inclusive; buffer covers FIRST_DAY..LAST_DAY
+# Days already PUBLISHED must never change: a player who solved day N must
+# keep seeing the same puzzle in the archive. Curation is a global greedy
+# pass, so extending LAST_DAY reshuffles earlier picks; we therefore keep
+# every day <= PRESERVE_THROUGH from the existing data/puzzles.json and only
+# take the freshly generated days after it. Bump this to the current day
+# index before each extension run. Day 63 = 2026-09-06.
+PRESERVE_THROUGH = 63
 NUM_DAYS = LAST_DAY - FIRST_DAY + 1  # contiguous day count
 MIN_C_LEN = 8
 MIN_PART_LEN = 2
@@ -937,6 +944,28 @@ def build_puzzles(defs, selected, groups):
 
 
 # ----------------------------------------------------------------------------
+def merge_preserved(puzzles):
+    """Keep already-published days byte-for-byte; take new days from `puzzles`."""
+    if PRESERVE_THROUGH is None or not os.path.exists(PUZZLES_JSON_PATH):
+        return puzzles
+    with open(PUZZLES_JSON_PATH, encoding="utf-8") as fh:
+        prev = {p["day"]: p for p in json.load(fh)}
+    kept = [prev[d] for d in sorted(prev) if d <= PRESERVE_THROUGH]
+    fresh = [p for p in puzzles if p["day"] > PRESERVE_THROUGH]
+    merged = kept + fresh
+    print(f"[gen] preserved {len(kept)} published days (<= {PRESERVE_THROUGH}), "
+          f"{len(fresh)} newly generated")
+    seen = {}
+    for p in merged:
+        w = p["c"]["word"]
+        if w in seen:
+            print(f"[gen] WARNING: final word {w} repeats on days "
+                  f"{seen[w]} and {p['day']}")
+        else:
+            seen[w] = p["day"]
+    return merged
+
+
 # Output
 # ----------------------------------------------------------------------------
 def write_outputs(puzzles):
@@ -1010,6 +1039,7 @@ def main():
 
     selected = curate(triples, NUM_DAYS)
     puzzles = build_puzzles(defs, selected, groups)
+    puzzles = merge_preserved(puzzles)
 
     # Uniqueness report: days whose pooled letters spell more than one valid
     # word. Those days accept any of the anagrams as a correct final answer.

@@ -2041,7 +2041,7 @@ window.PUZZLES = [
     "accept": [
       "TOLERANCE"
     ],
-    "difficulty": 2
+    "difficulty": 1
   },
   {
     "day": 68,
@@ -2081,7 +2081,7 @@ window.PUZZLES = [
     "accept": [
       "REASONABLY"
     ],
-    "difficulty": 5
+    "difficulty": 4
   },
   {
     "day": 70,
@@ -2181,7 +2181,7 @@ window.PUZZLES = [
     "accept": [
       "TRANSPORT"
     ],
-    "difficulty": 4
+    "difficulty": 3
   },
   {
     "day": 75,
@@ -2261,7 +2261,7 @@ window.PUZZLES = [
     "accept": [
       "CUSTOMER"
     ],
-    "difficulty": 2
+    "difficulty": 1
   },
   {
     "day": 79,
@@ -2281,7 +2281,7 @@ window.PUZZLES = [
     "accept": [
       "DECISION"
     ],
-    "difficulty": 3
+    "difficulty": 2
   },
   {
     "day": 80,
@@ -2442,7 +2442,7 @@ window.PUZZLES = [
     "accept": [
       "DIRECTORY"
     ],
-    "difficulty": 2
+    "difficulty": 1
   },
   {
     "day": 88,
@@ -2683,7 +2683,7 @@ window.PUZZLES = [
     "accept": [
       "BIRTHDAY"
     ],
-    "difficulty": 2
+    "difficulty": 1
   },
   {
     "day": 100,
@@ -2723,7 +2723,7 @@ window.PUZZLES = [
     "accept": [
       "GUARANTEE"
     ],
-    "difficulty": 3
+    "difficulty": 2
   },
   {
     "day": 102,
@@ -2884,7 +2884,7 @@ window.PUZZLES = [
     "accept": [
       "BRILLIANT"
     ],
-    "difficulty": 3
+    "difficulty": 2
   },
   {
     "day": 110,
@@ -3044,7 +3044,7 @@ window.PUZZLES = [
     "accept": [
       "SEPARATELY"
     ],
-    "difficulty": 5
+    "difficulty": 4
   },
   {
     "day": 118,
@@ -3064,7 +3064,7 @@ window.PUZZLES = [
     "accept": [
       "PERFECTION"
     ],
-    "difficulty": 4
+    "difficulty": 3
   },
   {
     "day": 119,
@@ -3124,7 +3124,7 @@ window.PUZZLES = [
     "accept": [
       "ASSEMBLY"
     ],
-    "difficulty": 3
+    "difficulty": 2
   },
   {
     "day": 122,
@@ -3285,5 +3285,1007 @@ window.PUZZLES = [
       "FORMATION"
     ],
     "difficulty": 3
+  },
+  {
+    "day": 130,
+    "date": "2026-11-12",
+    "a": {
+      "word": "BRING",
+      "clue": "take something or somebody with oneself somewhere"
+    },
+    "b": {
+      "word": "HATE",
+      "clue": "dislike intensely"
+    },
+    "c": {
+      "word": "BREATHING",
+      "clue": "the bodily process of inhalation and exhalation"
+    },
+    "accept": [
+      "BREATHING"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 131,
+    "date": "2026-11-13",
+    "a": {
+      "word": "PERCENT",
+      "clue": "a proportion in relation to a whole"
+    },
+    "b": {
+      "word": "MALE",
+      "clue": "being the sex that produces gametes that perform the fertilizing function in generation"
+    },
+    "c": {
+      "word": "REPLACEMENT",
+      "clue": "the act of furnishing an equivalent person or thing in the place of another"
+    },
+    "accept": [
+      "REPLACEMENT"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 132,
+    "date": "2026-11-14",
+    "a": {
+      "word": "OVER",
+      "clue": "at or to a point across intervening space etc."
+    },
+    "b": {
+      "word": "NATION",
+      "clue": "a politically organized body of people under a single government"
+    },
+    "c": {
+      "word": "RENOVATION",
+      "clue": "the act of improving by renewing and restoring"
+    },
+    "accept": [
+      "RENOVATION"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 133,
+    "date": "2026-11-15",
+    "a": {
+      "word": "ANTI",
+      "clue": "not in favor of"
+    },
+    "b": {
+      "word": "MADE",
+      "clue": "produced by a manufacturing process"
+    },
+    "c": {
+      "word": "ANIMATED",
+      "clue": "having life or vigor or spirit"
+    },
+    "accept": [
+      "ANIMATED",
+      "DIAMANTE"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 134,
+    "date": "2026-11-16",
+    "a": {
+      "word": "DIG",
+      "clue": "turn up, loosen, or remove earth"
+    },
+    "b": {
+      "word": "NEEDS",
+      "clue": "in such a manner as could not be otherwise"
+    },
+    "c": {
+      "word": "DESIGNED",
+      "clue": "done or made or performed with purpose and intent"
+    },
+    "accept": [
+      "DESIGNED"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 135,
+    "date": "2026-11-17",
+    "a": {
+      "word": "OIL",
+      "clue": "a slippery or viscous liquid or liquefiable substance not miscible with water"
+    },
+    "b": {
+      "word": "GRAIN",
+      "clue": "a relatively small granular particle of a substance"
+    },
+    "c": {
+      "word": "ORIGINAL",
+      "clue": "preceding all others in time or being as first made or performed"
+    },
+    "accept": [
+      "ORIGINAL"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 136,
+    "date": "2026-11-18",
+    "a": {
+      "word": "RID",
+      "clue": "relieve from"
+    },
+    "b": {
+      "word": "NOTICE",
+      "clue": "discover or determine the existence, presence, or fact of"
+    },
+    "c": {
+      "word": "DIRECTION",
+      "clue": "a line leading to a place or point"
+    },
+    "accept": [
+      "DIRECTION"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 137,
+    "date": "2026-11-19",
+    "a": {
+      "word": "SHORT",
+      "clue": "primarily temporal sense"
+    },
+    "b": {
+      "word": "GIVE",
+      "clue": "cause to have, in the abstract sense or physical sense"
+    },
+    "c": {
+      "word": "OVERSIGHT",
+      "clue": "a mistake resulting from inattention"
+    },
+    "accept": [
+      "OVERSIGHT"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 138,
+    "date": "2026-11-20",
+    "a": {
+      "word": "GONE",
+      "clue": "destroyed or killed"
+    },
+    "b": {
+      "word": "RETAIN",
+      "clue": "allow to remain in a place or position or maintain a property or feature"
+    },
+    "c": {
+      "word": "GENERATION",
+      "clue": "all the people living at the same time or of approximately the same age"
+    },
+    "accept": [
+      "GENERATION"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 139,
+    "date": "2026-11-21",
+    "a": {
+      "word": "RENT",
+      "clue": "a payment or series of payments made by the lessee to an owner for use of some property, facility, equipment, or service"
+    },
+    "b": {
+      "word": "AMOUNT",
+      "clue": "a quantity of money"
+    },
+    "c": {
+      "word": "TOURNAMENT",
+      "clue": "a sporting competition in which contestants play a series of games to decide the winner"
+    },
+    "accept": [
+      "TOURNAMENT"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 140,
+    "date": "2026-11-22",
+    "a": {
+      "word": "FIND",
+      "clue": "come upon, as if by accident"
+    },
+    "b": {
+      "word": "ONCE",
+      "clue": "on one occasion"
+    },
+    "c": {
+      "word": "CONFINED",
+      "clue": "not free to move about"
+    },
+    "accept": [
+      "CONFINED"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 141,
+    "date": "2026-11-23",
+    "a": {
+      "word": "MAN",
+      "clue": "an adult person who is male"
+    },
+    "b": {
+      "word": "LATER",
+      "clue": "happening at a time subsequent to a reference time"
+    },
+    "c": {
+      "word": "MATERNAL",
+      "clue": "characteristic of a mother"
+    },
+    "accept": [
+      "MATERNAL"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 142,
+    "date": "2026-11-24",
+    "a": {
+      "word": "LEGS",
+      "clue": "staying power"
+    },
+    "b": {
+      "word": "FINE",
+      "clue": "minutely precise especially in differences in meaning"
+    },
+    "c": {
+      "word": "FEELINGS",
+      "clue": "emotional or moral sensitivity"
+    },
+    "accept": [
+      "FEELINGS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 143,
+    "date": "2026-11-25",
+    "a": {
+      "word": "KNOW",
+      "clue": "be cognizant or aware of a fact or a specific piece of information"
+    },
+    "b": {
+      "word": "BREAD",
+      "clue": "food made from dough of flour or meal and usually raised with yeast or baking powder and then baked"
+    },
+    "c": {
+      "word": "BREAKDOWN",
+      "clue": "the act of disrupting an established order so it fails to continue"
+    },
+    "accept": [
+      "BREAKDOWN"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 144,
+    "date": "2026-11-26",
+    "a": {
+      "word": "DONE",
+      "clue": "having finished or arrived at completion"
+    },
+    "b": {
+      "word": "SCARY",
+      "clue": "provoking fear terror"
+    },
+    "c": {
+      "word": "SECONDARY",
+      "clue": "being of second rank or importance or value"
+    },
+    "accept": [
+      "SECONDARY"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 145,
+    "date": "2026-11-27",
+    "a": {
+      "word": "POINT",
+      "clue": "a geometric element that has position but no extension"
+    },
+    "b": {
+      "word": "LATELY",
+      "clue": "in the recent past"
+    },
+    "c": {
+      "word": "POTENTIALLY",
+      "clue": "with a possibility of becoming actual"
+    },
+    "accept": [
+      "POTENTIALLY"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 146,
+    "date": "2026-11-28",
+    "a": {
+      "word": "TYPE",
+      "clue": "a subdivision of a particular kind of thing"
+    },
+    "b": {
+      "word": "LEADER",
+      "clue": "a person who rules or guides or inspires others"
+    },
+    "c": {
+      "word": "REPEATEDLY",
+      "clue": "several time"
+    },
+    "accept": [
+      "REPEATEDLY"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 147,
+    "date": "2026-11-29",
+    "a": {
+      "word": "BROKE",
+      "clue": "lacking funds"
+    },
+    "b": {
+      "word": "DAY",
+      "clue": "time for Earth to make a complete rotation on its axis"
+    },
+    "c": {
+      "word": "KEYBOARD",
+      "clue": "device consisting of a set of keys on a piano or organ or typewriter or typesetting machine or computer or the like"
+    },
+    "accept": [
+      "KEYBOARD"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 148,
+    "date": "2026-11-30",
+    "a": {
+      "word": "PILE",
+      "clue": "a collection of objects laid on top of each other"
+    },
+    "b": {
+      "word": "BOSS",
+      "clue": "a person who exercises control over workers"
+    },
+    "c": {
+      "word": "POSSIBLE",
+      "clue": "capable of happening or existing"
+    },
+    "accept": [
+      "POSSIBLE"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 149,
+    "date": "2026-12-01",
+    "a": {
+      "word": "SEE",
+      "clue": "perceive by sight or have the power to perceive by sight"
+    },
+    "b": {
+      "word": "GRANT",
+      "clue": "let have"
+    },
+    "c": {
+      "word": "SERGEANT",
+      "clue": "any of several noncommissioned officer ranks in the Army or Air Force or Marines ranking above a corporal"
+    },
+    "accept": [
+      "SERGEANT"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 150,
+    "date": "2026-12-02",
+    "a": {
+      "word": "FIT",
+      "clue": "be agreeable or acceptable to"
+    },
+    "b": {
+      "word": "FENDER",
+      "clue": "a barrier that surrounds the wheels of a vehicle to block splashing water or mud"
+    },
+    "c": {
+      "word": "DIFFERENT",
+      "clue": "unlike in nature or quality or form or degree"
+    },
+    "accept": [
+      "DIFFERENT"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 151,
+    "date": "2026-12-03",
+    "a": {
+      "word": "COMEDY",
+      "clue": "light and humorous drama with a happy ending"
+    },
+    "b": {
+      "word": "CAR",
+      "clue": "a motor vehicle with four wheels"
+    },
+    "c": {
+      "word": "DEMOCRACY",
+      "clue": "the political orientation of those who favor government by the people or by their elected representatives"
+    },
+    "accept": [
+      "DEMOCRACY"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 152,
+    "date": "2026-12-04",
+    "a": {
+      "word": "SERIES",
+      "clue": "similar things placed in order or happening one after another"
+    },
+    "b": {
+      "word": "CANT",
+      "clue": "stock phrases that have become nonsense through endless repetition"
+    },
+    "c": {
+      "word": "RESISTANCE",
+      "clue": "the action of opposing something that you disapprove or disagree with"
+    },
+    "accept": [
+      "RESISTANCE"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 153,
+    "date": "2026-12-05",
+    "a": {
+      "word": "MAIL",
+      "clue": "send via the postal service"
+    },
+    "b": {
+      "word": "CHANCE",
+      "clue": "a possibility due to a favorable combination of circumstances"
+    },
+    "c": {
+      "word": "MECHANICAL",
+      "clue": "using mechanisms or tools or devices"
+    },
+    "accept": [
+      "MECHANICAL"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 154,
+    "date": "2026-12-06",
+    "a": {
+      "word": "SAY",
+      "clue": "express in words"
+    },
+    "b": {
+      "word": "SNAIL",
+      "clue": "freshwater or marine or terrestrial gastropod mollusk usually having an external enclosing spiral shell"
+    },
+    "c": {
+      "word": "ANALYSIS",
+      "clue": "an investigation of the component parts of a whole and their relations in making up the whole"
+    },
+    "accept": [
+      "ANALYSIS"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 155,
+    "date": "2026-12-07",
+    "a": {
+      "word": "BUT",
+      "clue": "and nothing more"
+    },
+    "b": {
+      "word": "AISLE",
+      "clue": "passageway between seating areas as in an auditorium or passenger vehicle or between areas of shelves of goods as in…"
+    },
+    "c": {
+      "word": "SUITABLE",
+      "clue": "meant or adapted for an occasion or use"
+    },
+    "accept": [
+      "SUITABLE"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 156,
+    "date": "2026-12-08",
+    "a": {
+      "word": "WORSE",
+      "clue": "inferior to another in quality or condition or desirability"
+    },
+    "b": {
+      "word": "FAT",
+      "clue": "having an abundance of flesh"
+    },
+    "c": {
+      "word": "SOFTWARE",
+      "clue": "written programs or procedures or rules and associated documentation pertaining to the operation of a computer system…"
+    },
+    "accept": [
+      "SOFTWARE"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 157,
+    "date": "2026-12-09",
+    "a": {
+      "word": "OIL",
+      "clue": "a slippery or viscous liquid or liquefiable substance not miscible with water"
+    },
+    "b": {
+      "word": "ACTION",
+      "clue": "something done"
+    },
+    "c": {
+      "word": "COALITION",
+      "clue": "an organization of people involved in a pact or treaty"
+    },
+    "accept": [
+      "COALITION"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 158,
+    "date": "2026-12-10",
+    "a": {
+      "word": "MOIST",
+      "clue": "slightly wet"
+    },
+    "b": {
+      "word": "SEEM",
+      "clue": "give a certain impression or have a certain outward aspect"
+    },
+    "c": {
+      "word": "SOMETIMES",
+      "clue": "on certain occasions or in certain cases but not always"
+    },
+    "accept": [
+      "SOMETIMES"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 159,
+    "date": "2026-12-11",
+    "a": {
+      "word": "COUNTER",
+      "clue": "table consisting of a horizontal surface over which business is transacted"
+    },
+    "b": {
+      "word": "BIT",
+      "clue": "a small piece or quantity of something"
+    },
+    "c": {
+      "word": "CONTRIBUTE",
+      "clue": "bestow a quality on"
+    },
+    "accept": [
+      "CONTRIBUTE"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 160,
+    "date": "2026-12-12",
+    "a": {
+      "word": "CANCEL",
+      "clue": "postpone indefinitely or annul something that was scheduled"
+    },
+    "b": {
+      "word": "ABOUT",
+      "clue": "imprecise but fairly close to correct"
+    },
+    "c": {
+      "word": "ACCOUNTABLE",
+      "clue": "liable to account for one's actions"
+    },
+    "accept": [
+      "ACCOUNTABLE"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 161,
+    "date": "2026-12-13",
+    "a": {
+      "word": "LIGHT",
+      "clue": "electromagnetic radiation that can produce a visual sensation"
+    },
+    "b": {
+      "word": "MAY",
+      "clue": "thorny Eurasian shrub of small tree having dense clusters of white to scarlet flowers followed by deep red berries"
+    },
+    "c": {
+      "word": "ALMIGHTY",
+      "clue": "having unlimited power"
+    },
+    "accept": [
+      "ALMIGHTY"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 162,
+    "date": "2026-12-14",
+    "a": {
+      "word": "INN",
+      "clue": "a hotel providing overnight lodging for travelers"
+    },
+    "b": {
+      "word": "LARGE",
+      "clue": "above average in size or number or quantity or magnitude or extent"
+    },
+    "c": {
+      "word": "LEARNING",
+      "clue": "the cognitive process of acquiring skill or knowledge"
+    },
+    "accept": [
+      "LEARNING"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 163,
+    "date": "2026-12-15",
+    "a": {
+      "word": "NEVER",
+      "clue": "not ever"
+    },
+    "b": {
+      "word": "RED",
+      "clue": "of a color at the end of the color spectrum"
+    },
+    "c": {
+      "word": "REVEREND",
+      "clue": "a member of the clergy and a spiritual leader of the Christian Church"
+    },
+    "accept": [
+      "REVEREND"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 164,
+    "date": "2026-12-16",
+    "a": {
+      "word": "ONCE",
+      "clue": "on one occasion"
+    },
+    "b": {
+      "word": "ARGUE",
+      "clue": "present reasons and arguments"
+    },
+    "c": {
+      "word": "ENCOURAGE",
+      "clue": "contribute to the progress or growth of"
+    },
+    "accept": [
+      "ENCOURAGE"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 165,
+    "date": "2026-12-17",
+    "a": {
+      "word": "HOUR",
+      "clue": "a period of time equal to 1/24th of a day"
+    },
+    "b": {
+      "word": "BEING",
+      "clue": "the state or fact of existing"
+    },
+    "c": {
+      "word": "NEIGHBOUR",
+      "clue": "a nearby object of the same kind"
+    },
+    "accept": [
+      "NEIGHBOUR"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 166,
+    "date": "2026-12-18",
+    "a": {
+      "word": "BRING",
+      "clue": "take something or somebody with oneself somewhere"
+    },
+    "b": {
+      "word": "AGAIN",
+      "clue": "anew"
+    },
+    "c": {
+      "word": "BARGAINING",
+      "clue": "the negotiation of the terms of a transaction or agreement"
+    },
+    "accept": [
+      "BARGAINING"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 167,
+    "date": "2026-12-19",
+    "a": {
+      "word": "TRIED",
+      "clue": "tested and proved to be reliable"
+    },
+    "b": {
+      "word": "AGENT",
+      "clue": "an active and efficient cause"
+    },
+    "c": {
+      "word": "INTEGRATED",
+      "clue": "formed or united into a whole"
+    },
+    "accept": [
+      "INTEGRATED"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 168,
+    "date": "2026-12-20",
+    "a": {
+      "word": "SHOP",
+      "clue": "a mercantile establishment for the retail sale of goods or services"
+    },
+    "b": {
+      "word": "TAIL",
+      "clue": "the posterior part of the body of a vertebrate especially when elongated and extending beyond the trunk or main part of…"
+    },
+    "c": {
+      "word": "HOSPITAL",
+      "clue": "a health facility where patients receive treatment"
+    },
+    "accept": [
+      "HOSPITAL"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 169,
+    "date": "2026-12-21",
+    "a": {
+      "word": "SOLO",
+      "clue": "any activity that is performed alone without assistance"
+    },
+    "b": {
+      "word": "UNIT",
+      "clue": "any division of quantity accepted as a standard of measurement or exchange"
+    },
+    "c": {
+      "word": "SOLUTION",
+      "clue": "a homogeneous mixture of two or more substances"
+    },
+    "accept": [
+      "SOLUTION"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 170,
+    "date": "2026-12-22",
+    "a": {
+      "word": "MOST",
+      "clue": "used to form the superlative"
+    },
+    "b": {
+      "word": "DICE",
+      "clue": "a small cube with 1 to 6 spots on the six faces"
+    },
+    "c": {
+      "word": "DOMESTIC",
+      "clue": "of concern to or concerning the internal affairs of a nation"
+    },
+    "accept": [
+      "DOMESTIC"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 171,
+    "date": "2026-12-23",
+    "a": {
+      "word": "STILL",
+      "clue": "with reference to action or condition"
+    },
+    "b": {
+      "word": "BACK",
+      "clue": "in or to or toward a former location"
+    },
+    "c": {
+      "word": "BLACKLIST",
+      "clue": "a list of people who are out of favor"
+    },
+    "accept": [
+      "BLACKLIST"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 172,
+    "date": "2026-12-24",
+    "a": {
+      "word": "TITLE",
+      "clue": "a heading that names a statute or legislative bill"
+    },
+    "b": {
+      "word": "MANY",
+      "clue": "a quantifier that can be used with count nouns and is often preceded by as' or too' or so' or that'"
+    },
+    "c": {
+      "word": "MENTALITY",
+      "clue": "mental ability"
+    },
+    "accept": [
+      "MENTALITY"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 173,
+    "date": "2026-12-25",
+    "a": {
+      "word": "HOTEL",
+      "clue": "a building where travelers can pay for lodging and meals and other services"
+    },
+    "b": {
+      "word": "PRICE",
+      "clue": "the property of having material worth"
+    },
+    "c": {
+      "word": "HELICOPTER",
+      "clue": "an aircraft without wings that obtains its lift from the rotation of overhead blades"
+    },
+    "accept": [
+      "HELICOPTER"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 174,
+    "date": "2026-12-26",
+    "a": {
+      "word": "LEVEL",
+      "clue": "a position on a scale of intensity or amount or quality"
+    },
+    "b": {
+      "word": "URBAN",
+      "clue": "relating to or concerned with a city or densely populated area"
+    },
+    "c": {
+      "word": "VULNERABLE",
+      "clue": "susceptible to attack"
+    },
+    "accept": [
+      "VULNERABLE"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 175,
+    "date": "2026-12-27",
+    "a": {
+      "word": "OIL",
+      "clue": "a slippery or viscous liquid or liquefiable substance not miscible with water"
+    },
+    "b": {
+      "word": "CATCH",
+      "clue": "discover or come upon accidentally, suddenly, or unexpectedly"
+    },
+    "c": {
+      "word": "CATHOLIC",
+      "clue": "free from provincial prejudices or attachments"
+    },
+    "accept": [
+      "CATHOLIC"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 176,
+    "date": "2026-12-28",
+    "a": {
+      "word": "VERY",
+      "clue": "used as intensifiers"
+    },
+    "b": {
+      "word": "SITE",
+      "clue": "the piece of land on which something is located"
+    },
+    "c": {
+      "word": "SEVERITY",
+      "clue": "used of the degree of something undesirable e.g. pain or weather"
+    },
+    "accept": [
+      "SEVERITY"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 177,
+    "date": "2026-12-29",
+    "a": {
+      "word": "EVER",
+      "clue": "at any time"
+    },
+    "b": {
+      "word": "SOLD",
+      "clue": "disposed of to a purchaser"
+    },
+    "c": {
+      "word": "RESOLVED",
+      "clue": "determined"
+    },
+    "accept": [
+      "RESOLVED"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 178,
+    "date": "2026-12-30",
+    "a": {
+      "word": "MIKE",
+      "clue": "device for converting sound waves into electrical energy"
+    },
+    "b": {
+      "word": "GRANT",
+      "clue": "let have"
+    },
+    "c": {
+      "word": "MARKETING",
+      "clue": "the exchange of goods for an agreed sum of money"
+    },
+    "accept": [
+      "MARKETING"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 179,
+    "date": "2026-12-31",
+    "a": {
+      "word": "OUT",
+      "clue": "away from home"
+    },
+    "b": {
+      "word": "COURSE",
+      "clue": "education imparted in a series of lessons or meetings"
+    },
+    "c": {
+      "word": "COURTEOUS",
+      "clue": "exhibiting courtesy and politeness"
+    },
+    "accept": [
+      "COURTEOUS",
+      "OUTSOURCE"
+    ],
+    "difficulty": 2
   }
 ];
