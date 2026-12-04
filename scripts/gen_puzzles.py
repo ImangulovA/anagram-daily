@@ -52,14 +52,14 @@ ANCHOR_DATE = date(2026, 7, 5)   # day 0 (public launch anchor)
 # playtest days BEFORE launch. date(day) = ANCHOR_DATE + day. So:
 #   day -34 -> 2026-06-01, day -1 -> 2026-07-04, day 0 -> 2026-07-05.
 FIRST_DAY = -34
-LAST_DAY = 179                    # inclusive; buffer covers FIRST_DAY..LAST_DAY
+LAST_DAY = 269                    # inclusive; buffer covers FIRST_DAY..LAST_DAY
 # Days already PUBLISHED must never change: a player who solved day N must
 # keep seeing the same puzzle in the archive. Curation is a global greedy
 # pass, so extending LAST_DAY reshuffles earlier picks; we therefore keep
 # every day <= PRESERVE_THROUGH from the existing data/puzzles.json and only
 # take the freshly generated days after it. Bump this to the current day
-# index before each extension run. Day 63 = 2026-09-06.
-PRESERVE_THROUGH = 63
+# index before each extension run. Day 152 = 2026-12-04.
+PRESERVE_THROUGH = 152
 NUM_DAYS = LAST_DAY - FIRST_DAY + 1  # contiguous day count
 MIN_C_LEN = 8
 MIN_PART_LEN = 2

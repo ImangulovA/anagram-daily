@@ -3785,7 +3785,7 @@ window.PUZZLES = [
     "accept": [
       "ANALYSIS"
     ],
-    "difficulty": 4
+    "difficulty": 3
   },
   {
     "day": 155,
@@ -3865,7 +3865,7 @@ window.PUZZLES = [
     "accept": [
       "SOMETIMES"
     ],
-    "difficulty": 5
+    "difficulty": 4
   },
   {
     "day": 159,
@@ -3985,7 +3985,7 @@ window.PUZZLES = [
     "accept": [
       "ENCOURAGE"
     ],
-    "difficulty": 4
+    "difficulty": 3
   },
   {
     "day": 165,
@@ -4286,6 +4286,1810 @@ window.PUZZLES = [
       "COURTEOUS",
       "OUTSOURCE"
     ],
+    "difficulty": 1
+  },
+  {
+    "day": 180,
+    "date": "2027-01-01",
+    "a": {
+      "word": "TITLE",
+      "clue": "a heading that names a statute or legislative bill"
+    },
+    "b": {
+      "word": "IMAGE",
+      "clue": "an iconic mental representation"
+    },
+    "c": {
+      "word": "LEGITIMATE",
+      "clue": "authorized, sanctioned by, or in accordance with law"
+    },
+    "accept": [
+      "LEGITIMATE"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 181,
+    "date": "2027-01-02",
+    "a": {
+      "word": "FIRED",
+      "clue": "having lost your job"
+    },
+    "b": {
+      "word": "FENCE",
+      "clue": "a barrier that serves to enclose an area"
+    },
+    "c": {
+      "word": "DIFFERENCE",
+      "clue": "the quality of being unlike or dissimilar"
+    },
+    "accept": [
+      "DIFFERENCE"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 182,
+    "date": "2027-01-03",
+    "a": {
+      "word": "DRUG",
+      "clue": "a substance that is used as a medicine or narcotic"
+    },
+    "b": {
+      "word": "NICE",
+      "clue": "pleasant or pleasing or agreeable in nature or appearance"
+    },
+    "c": {
+      "word": "REDUCING",
+      "clue": "any process in which electrons are added to an atom or ion"
+    },
+    "accept": [
+      "REDUCING"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 183,
+    "date": "2027-01-04",
+    "a": {
+      "word": "RUN",
+      "clue": "move fast by using one's feet, with one foot off the ground at any given time"
+    },
+    "b": {
+      "word": "MOUSE",
+      "clue": "any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated…"
+    },
+    "c": {
+      "word": "NUMEROUS",
+      "clue": "amounting to a large indefinite number"
+    },
+    "accept": [
+      "NUMEROUS"
+    ],
     "difficulty": 2
+  },
+  {
+    "day": 184,
+    "date": "2027-01-05",
+    "a": {
+      "word": "SIGN",
+      "clue": "a perceptible indication of something not immediately apparent"
+    },
+    "b": {
+      "word": "NEAR",
+      "clue": "not far distant in time or space or degree or circumstances"
+    },
+    "c": {
+      "word": "EARNINGS",
+      "clue": "the excess of revenues over outlays in a given period of time"
+    },
+    "accept": [
+      "EARNINGS"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 185,
+    "date": "2027-01-06",
+    "a": {
+      "word": "SHORT",
+      "clue": "primarily temporal sense"
+    },
+    "b": {
+      "word": "HELD",
+      "clue": "occupied or in the control of"
+    },
+    "c": {
+      "word": "THRESHOLD",
+      "clue": "the starting point for a new state or experience"
+    },
+    "accept": [
+      "THRESHOLD"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 186,
+    "date": "2027-01-07",
+    "a": {
+      "word": "SOME",
+      "clue": "quantifier"
+    },
+    "b": {
+      "word": "TOPIC",
+      "clue": "the subject matter of a conversation or discussion"
+    },
+    "c": {
+      "word": "COMPOSITE",
+      "clue": "a conceptual whole made up of complicated and related parts"
+    },
+    "accept": [
+      "COMPOSITE"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 187,
+    "date": "2027-01-08",
+    "a": {
+      "word": "SITE",
+      "clue": "the piece of land on which something is located"
+    },
+    "b": {
+      "word": "RENTING",
+      "clue": "the act of paying for the use of something"
+    },
+    "c": {
+      "word": "INTERESTING",
+      "clue": "arousing or holding the attention"
+    },
+    "accept": [
+      "INTERESTING"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 188,
+    "date": "2027-01-09",
+    "a": {
+      "word": "OASIS",
+      "clue": "a shelter serving as a place of safety or sanctuary"
+    },
+    "b": {
+      "word": "ACTION",
+      "clue": "something done"
+    },
+    "c": {
+      "word": "ASSOCIATION",
+      "clue": "a formal organization of people or groups of people"
+    },
+    "accept": [
+      "ASSOCIATION"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 189,
+    "date": "2027-01-10",
+    "a": {
+      "word": "THUS",
+      "clue": "from that fact or reason or as a result"
+    },
+    "b": {
+      "word": "BILL",
+      "clue": "a statute in draft before it becomes law"
+    },
+    "c": {
+      "word": "BULLSHIT",
+      "clue": "speak insincerely or without regard for facts or truths"
+    },
+    "accept": [
+      "BULLSHIT"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 190,
+    "date": "2027-01-11",
+    "a": {
+      "word": "METRO",
+      "clue": "an electric railway operating below the surface of the ground"
+    },
+    "b": {
+      "word": "CUP",
+      "clue": "a small open container usually used for drinking"
+    },
+    "c": {
+      "word": "COMPUTER",
+      "clue": "a machine for performing calculations automatically"
+    },
+    "accept": [
+      "COMPUTER"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 191,
+    "date": "2027-01-12",
+    "a": {
+      "word": "SIGN",
+      "clue": "a perceptible indication of something not immediately apparent"
+    },
+    "b": {
+      "word": "LATE",
+      "clue": "being or occurring at an advanced period of time or after a usual or expected time"
+    },
+    "c": {
+      "word": "STEALING",
+      "clue": "the act of taking something from someone unlawfully"
+    },
+    "accept": [
+      "GENITALS",
+      "STEALING"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 192,
+    "date": "2027-01-13",
+    "a": {
+      "word": "WRITE",
+      "clue": "produce a literary work"
+    },
+    "b": {
+      "word": "SHOE",
+      "clue": "footwear shaped to fit the foot with a flexible upper of leather or plastic and a sole and heel of heavier material"
+    },
+    "c": {
+      "word": "OTHERWISE",
+      "clue": "in other respects or ways"
+    },
+    "accept": [
+      "OTHERWISE"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 193,
+    "date": "2027-01-14",
+    "a": {
+      "word": "WRONG",
+      "clue": "not correct"
+    },
+    "b": {
+      "word": "LIFE",
+      "clue": "a characteristic state or mode of living"
+    },
+    "c": {
+      "word": "FLOWERING",
+      "clue": "the time and process of budding and unfolding of blossoms"
+    },
+    "accept": [
+      "FLOWERING"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 194,
+    "date": "2027-01-15",
+    "a": {
+      "word": "TUNE",
+      "clue": "a succession of notes forming a distinctive sequence"
+    },
+    "b": {
+      "word": "VALLEY",
+      "clue": "a long depression in the surface of the land that usually contains a river"
+    },
+    "c": {
+      "word": "EVENTUALLY",
+      "clue": "after an unspecified period of time or an especially long delay"
+    },
+    "accept": [
+      "EVENTUALLY"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 195,
+    "date": "2027-01-16",
+    "a": {
+      "word": "NOTICE",
+      "clue": "discover or determine the existence, presence, or fact of"
+    },
+    "b": {
+      "word": "TRAIN",
+      "clue": "public transport provided by a line of railway cars coupled together and drawn by a locomotive"
+    },
+    "c": {
+      "word": "INTERACTION",
+      "clue": "a mutual or reciprocal action"
+    },
+    "accept": [
+      "INTERACTION"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 196,
+    "date": "2027-01-17",
+    "a": {
+      "word": "GIRL",
+      "clue": "a young woman"
+    },
+    "b": {
+      "word": "SENT",
+      "clue": "caused or enabled to go or be conveyed or transmitted"
+    },
+    "c": {
+      "word": "STERLING",
+      "clue": "highest in quality"
+    },
+    "accept": [
+      "STERLING"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 197,
+    "date": "2027-01-18",
+    "a": {
+      "word": "STILL",
+      "clue": "with reference to action or condition"
+    },
+    "b": {
+      "word": "PAY",
+      "clue": "give money, usually in exchange for goods or services"
+    },
+    "c": {
+      "word": "PLAYLIST",
+      "clue": "a list of musical selections for performance or for broadcast by radio"
+    },
+    "accept": [
+      "PLAYLIST"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 198,
+    "date": "2027-01-19",
+    "a": {
+      "word": "RED",
+      "clue": "of a color at the end of the color spectrum"
+    },
+    "b": {
+      "word": "SONIC",
+      "clue": "relating to audible sound"
+    },
+    "c": {
+      "word": "CONSIDER",
+      "clue": "deem to be"
+    },
+    "accept": [
+      "CONSIDER"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 199,
+    "date": "2027-01-20",
+    "a": {
+      "word": "RINGS",
+      "clue": "gymnastic apparatus consisting of a pair of heavy metal circles suspended by ropes"
+    },
+    "b": {
+      "word": "EACH",
+      "clue": "to or from every one of two or more"
+    },
+    "c": {
+      "word": "SEARCHING",
+      "clue": "diligent and thorough in inquiry or investigation"
+    },
+    "accept": [
+      "SEARCHING"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 200,
+    "date": "2027-01-21",
+    "a": {
+      "word": "THING",
+      "clue": "a special situation"
+    },
+    "b": {
+      "word": "GEAR",
+      "clue": "set the level or character of"
+    },
+    "c": {
+      "word": "GATHERING",
+      "clue": "the social act of assembling"
+    },
+    "accept": [
+      "GATHERING"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 201,
+    "date": "2027-01-22",
+    "a": {
+      "word": "TOO",
+      "clue": "to a degree exceeding normal or proper limits"
+    },
+    "b": {
+      "word": "VITAMIN",
+      "clue": "any of a group of organic substances essential in small quantities to normal metabolism"
+    },
+    "c": {
+      "word": "MOTIVATION",
+      "clue": "the psychological feature that arouses an organism to action toward a desired goal"
+    },
+    "accept": [
+      "MOTIVATION"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 202,
+    "date": "2027-01-23",
+    "a": {
+      "word": "COMING",
+      "clue": "of the relatively near future"
+    },
+    "b": {
+      "word": "DAMN",
+      "clue": "used as expletives"
+    },
+    "c": {
+      "word": "COMMANDING",
+      "clue": "used of a height or viewpoint"
+    },
+    "accept": [
+      "COMMANDING"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 203,
+    "date": "2027-01-24",
+    "a": {
+      "word": "CENT",
+      "clue": "a fractional monetary unit of several countries"
+    },
+    "b": {
+      "word": "NEAR",
+      "clue": "not far distant in time or space or degree or circumstances"
+    },
+    "c": {
+      "word": "ENTRANCE",
+      "clue": "something that provides access"
+    },
+    "accept": [
+      "ENTRANCE"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 204,
+    "date": "2027-01-25",
+    "a": {
+      "word": "TOP",
+      "clue": "the upper part of anything"
+    },
+    "b": {
+      "word": "COLOR",
+      "clue": "a visual attribute of things that results from the light they emit or transmit or reflect"
+    },
+    "c": {
+      "word": "PROTOCOL",
+      "clue": "code of correct conduct"
+    },
+    "accept": [
+      "PROTOCOL"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 205,
+    "date": "2027-01-26",
+    "a": {
+      "word": "DIRT",
+      "clue": "the part of the earth's surface consisting of humus and disintegrated rock"
+    },
+    "b": {
+      "word": "CORE",
+      "clue": "a small group of indispensable persons or things"
+    },
+    "c": {
+      "word": "DIRECTOR",
+      "clue": "someone who controls resources and expenditures"
+    },
+    "accept": [
+      "CREDITOR",
+      "DIRECTOR"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 206,
+    "date": "2027-01-27",
+    "a": {
+      "word": "COOL",
+      "clue": "neither warm nor very cold"
+    },
+    "b": {
+      "word": "TEACH",
+      "clue": "impart skills or knowledge to"
+    },
+    "c": {
+      "word": "CHOCOLATE",
+      "clue": "a beverage made from cocoa powder and milk and sugar"
+    },
+    "accept": [
+      "CHOCOLATE"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 207,
+    "date": "2027-01-28",
+    "a": {
+      "word": "RIGHT",
+      "clue": "an abstract idea of that which is due to a person or governmental body by law or tradition or nature"
+    },
+    "b": {
+      "word": "LAST",
+      "clue": "immediately past"
+    },
+    "c": {
+      "word": "STARLIGHT",
+      "clue": "the light of the stars"
+    },
+    "accept": [
+      "STARLIGHT"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 208,
+    "date": "2027-01-29",
+    "a": {
+      "word": "PRO",
+      "clue": "in favor of"
+    },
+    "b": {
+      "word": "SENSIBLE",
+      "clue": "showing reason or sound judgment"
+    },
+    "c": {
+      "word": "RESPONSIBLE",
+      "clue": "worthy of or requiring responsibility or trust"
+    },
+    "accept": [
+      "RESPONSIBLE"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 209,
+    "date": "2027-01-30",
+    "a": {
+      "word": "PET",
+      "clue": "a domesticated animal kept for companionship or amusement"
+    },
+    "b": {
+      "word": "SERVICE",
+      "clue": "work done by one person or group that benefits another"
+    },
+    "c": {
+      "word": "RESPECTIVE",
+      "clue": "considered individually"
+    },
+    "accept": [
+      "RESPECTIVE"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 210,
+    "date": "2027-01-31",
+    "a": {
+      "word": "THERE",
+      "clue": "in or at that place"
+    },
+    "b": {
+      "word": "BAD",
+      "clue": "having undesirable or negative qualities"
+    },
+    "c": {
+      "word": "BREATHED",
+      "clue": "uttered without voice"
+    },
+    "accept": [
+      "BREATHED"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 211,
+    "date": "2027-02-01",
+    "a": {
+      "word": "FEWER",
+      "clue": "quantifier meaning a smaller number of"
+    },
+    "b": {
+      "word": "ALL",
+      "clue": "quantifier"
+    },
+    "c": {
+      "word": "FAREWELL",
+      "clue": "an acknowledgment or expression of goodwill at parting"
+    },
+    "accept": [
+      "FAREWELL"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 212,
+    "date": "2027-02-02",
+    "a": {
+      "word": "PAN",
+      "clue": "cooking utensil consisting of a wide metal vessel"
+    },
+    "b": {
+      "word": "MAGIC",
+      "clue": "any art that invokes supernatural powers"
+    },
+    "c": {
+      "word": "CAMPAIGN",
+      "clue": "a race between candidates for elective office"
+    },
+    "accept": [
+      "CAMPAIGN"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 213,
+    "date": "2027-02-03",
+    "a": {
+      "word": "LOST",
+      "clue": "no longer in your possession or control"
+    },
+    "b": {
+      "word": "AGAIN",
+      "clue": "anew"
+    },
+    "c": {
+      "word": "NOSTALGIA",
+      "clue": "longing for something past"
+    },
+    "accept": [
+      "NOSTALGIA"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 214,
+    "date": "2027-02-04",
+    "a": {
+      "word": "COOPER",
+      "clue": "a craftsman who makes or repairs wooden barrels or tubs"
+    },
+    "b": {
+      "word": "ART",
+      "clue": "the products of human creativity"
+    },
+    "c": {
+      "word": "CORPORATE",
+      "clue": "of or belonging to a corporation"
+    },
+    "accept": [
+      "CORPORATE"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 215,
+    "date": "2027-02-05",
+    "a": {
+      "word": "GIVE",
+      "clue": "cause to have, in the abstract sense or physical sense"
+    },
+    "b": {
+      "word": "CORNER",
+      "clue": "a place off to the side of an area"
+    },
+    "c": {
+      "word": "RECOVERING",
+      "clue": "returning to health after illness or debility"
+    },
+    "accept": [
+      "RECOVERING"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 216,
+    "date": "2027-02-06",
+    "a": {
+      "word": "PRIOR",
+      "clue": "earlier in time"
+    },
+    "b": {
+      "word": "COUNT",
+      "clue": "determine the number or amount of"
+    },
+    "c": {
+      "word": "CORRUPTION",
+      "clue": "lack of integrity or honesty"
+    },
+    "accept": [
+      "CORRUPTION"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 217,
+    "date": "2027-02-07",
+    "a": {
+      "word": "RING",
+      "clue": "sound loudly and sonorously"
+    },
+    "b": {
+      "word": "MADE",
+      "clue": "produced by a manufacturing process"
+    },
+    "c": {
+      "word": "DREAMING",
+      "clue": "a series of mental images and emotions occurring during sleep"
+    },
+    "accept": [
+      "DREAMING"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 218,
+    "date": "2027-02-08",
+    "a": {
+      "word": "SHIP",
+      "clue": "a vessel that carries passengers or freight"
+    },
+    "b": {
+      "word": "CLAY",
+      "clue": "a very fine-grained soil that is plastic when moist but hard when fired"
+    },
+    "c": {
+      "word": "PHYSICAL",
+      "clue": "involving the body as distinguished from the mind or spirit"
+    },
+    "accept": [
+      "PHYSICAL"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 219,
+    "date": "2027-02-09",
+    "a": {
+      "word": "MAIL",
+      "clue": "send via the postal service"
+    },
+    "b": {
+      "word": "FAIR",
+      "clue": "free from favoritism or self-interest or bias or deception"
+    },
+    "c": {
+      "word": "FAMILIAR",
+      "clue": "well known or easily recognized"
+    },
+    "accept": [
+      "FAMILIAR"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 220,
+    "date": "2027-02-10",
+    "a": {
+      "word": "POWER",
+      "clue": "possession of controlling influence"
+    },
+    "b": {
+      "word": "LACK",
+      "clue": "the state of needing something that is absent or unavailable"
+    },
+    "c": {
+      "word": "WORKPLACE",
+      "clue": "a place where work is done"
+    },
+    "accept": [
+      "WORKPLACE"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 221,
+    "date": "2027-02-11",
+    "a": {
+      "word": "FAR",
+      "clue": "to a considerable degree"
+    },
+    "b": {
+      "word": "BASKET",
+      "clue": "a container that is usually woven and has handles"
+    },
+    "c": {
+      "word": "BREAKFAST",
+      "clue": "the first meal of the day"
+    },
+    "accept": [
+      "BREAKFAST"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 222,
+    "date": "2027-02-12",
+    "a": {
+      "word": "PISS",
+      "clue": "eliminate urine"
+    },
+    "b": {
+      "word": "MOBILE",
+      "clue": "migratory"
+    },
+    "c": {
+      "word": "IMPOSSIBLE",
+      "clue": "not capable of occurring or being accomplished or dealt with"
+    },
+    "accept": [
+      "IMPOSSIBLE"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 223,
+    "date": "2027-02-13",
+    "a": {
+      "word": "FREE",
+      "clue": "able to act at will"
+    },
+    "b": {
+      "word": "THREAT",
+      "clue": "something that is a source of danger"
+    },
+    "c": {
+      "word": "THEREAFTER",
+      "clue": "from that time on"
+    },
+    "accept": [
+      "THEREAFTER"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 224,
+    "date": "2027-02-14",
+    "a": {
+      "word": "SUCH",
+      "clue": "to so extreme a degree"
+    },
+    "b": {
+      "word": "TEAM",
+      "clue": "a cooperative unit"
+    },
+    "c": {
+      "word": "MUSTACHE",
+      "clue": "an unshaved growth of hair on the upper lip"
+    },
+    "accept": [
+      "MUSTACHE"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 225,
+    "date": "2027-02-15",
+    "a": {
+      "word": "EAT",
+      "clue": "take in solid food"
+    },
+    "b": {
+      "word": "GUARD",
+      "clue": "a person who keeps watch over something or someone"
+    },
+    "c": {
+      "word": "GRADUATE",
+      "clue": "receive an academic degree upon completion of one's studies"
+    },
+    "accept": [
+      "GRADUATE"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 226,
+    "date": "2027-02-16",
+    "a": {
+      "word": "FIT",
+      "clue": "be agreeable or acceptable to"
+    },
+    "b": {
+      "word": "ALONG",
+      "clue": "with a forward motion"
+    },
+    "c": {
+      "word": "FLOATING",
+      "clue": "borne up by or suspended in a liquid"
+    },
+    "accept": [
+      "FLOATING"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 227,
+    "date": "2027-02-17",
+    "a": {
+      "word": "USING",
+      "clue": "an act that exploits or victimizes someone"
+    },
+    "b": {
+      "word": "VERY",
+      "clue": "used as intensifiers"
+    },
+    "c": {
+      "word": "SURVEYING",
+      "clue": "the practice of measuring angles and distances on the ground so that they can be accurately plotted on a map"
+    },
+    "accept": [
+      "SURVEYING"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 228,
+    "date": "2027-02-18",
+    "a": {
+      "word": "VEGAN",
+      "clue": "a strict vegetarian"
+    },
+    "b": {
+      "word": "DATA",
+      "clue": "a collection of facts from which conclusions may be drawn"
+    },
+    "c": {
+      "word": "ADVANTAGE",
+      "clue": "the quality of having a superior or more favorable position"
+    },
+    "accept": [
+      "ADVANTAGE"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 229,
+    "date": "2027-02-19",
+    "a": {
+      "word": "NON",
+      "clue": "negation of a word or group of words"
+    },
+    "b": {
+      "word": "PRODUCE",
+      "clue": "bring forth or yield"
+    },
+    "c": {
+      "word": "PRONOUNCED",
+      "clue": "strongly marked"
+    },
+    "accept": [
+      "PRONOUNCED"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 230,
+    "date": "2027-02-20",
+    "a": {
+      "word": "LESS",
+      "clue": "used to form the comparative of some adjectives and adverbs"
+    },
+    "b": {
+      "word": "ONLINE",
+      "clue": "being in progress now"
+    },
+    "c": {
+      "word": "LONELINESS",
+      "clue": "the state of being alone in solitary isolation"
+    },
+    "accept": [
+      "LONELINESS"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 231,
+    "date": "2027-02-21",
+    "a": {
+      "word": "TERMS",
+      "clue": "status with respect to the relations between people or groups"
+    },
+    "b": {
+      "word": "CUP",
+      "clue": "a small open container usually used for drinking"
+    },
+    "c": {
+      "word": "SPECTRUM",
+      "clue": "an ordered array of the components of an emission or wave"
+    },
+    "accept": [
+      "SPECTRUM"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 232,
+    "date": "2027-02-22",
+    "a": {
+      "word": "WILL",
+      "clue": "the capability of conscious choice and decision and intention"
+    },
+    "b": {
+      "word": "MIND",
+      "clue": "that which is responsible for one's thoughts and feelings"
+    },
+    "c": {
+      "word": "WINDMILL",
+      "clue": "a mill that is powered by the wind"
+    },
+    "accept": [
+      "WINDMILL"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 233,
+    "date": "2027-02-23",
+    "a": {
+      "word": "FLOW",
+      "clue": "the motion characteristic of fluids"
+    },
+    "b": {
+      "word": "PURE",
+      "clue": "free of extraneous elements of any kind"
+    },
+    "c": {
+      "word": "POWERFUL",
+      "clue": "having great power or force or potency or effect"
+    },
+    "accept": [
+      "POWERFUL"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 234,
+    "date": "2027-02-24",
+    "a": {
+      "word": "TREE",
+      "clue": "a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown"
+    },
+    "b": {
+      "word": "LOCAL",
+      "clue": "relating to or applicable to or concerned with the administration of a city or town or district rather than a larger…"
+    },
+    "c": {
+      "word": "ELECTORAL",
+      "clue": "of or relating to elections"
+    },
+    "accept": [
+      "ELECTORAL"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 235,
+    "date": "2027-02-25",
+    "a": {
+      "word": "WHEEL",
+      "clue": "a simple machine consisting of a circular frame with spokes that can rotate on a shaft or axle"
+    },
+    "b": {
+      "word": "MAIN",
+      "clue": "most important element"
+    },
+    "c": {
+      "word": "MEANWHILE",
+      "clue": "at the same time but in another place"
+    },
+    "accept": [
+      "MEANWHILE"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 236,
+    "date": "2027-02-26",
+    "a": {
+      "word": "PETER",
+      "clue": "obscene terms for penis"
+    },
+    "b": {
+      "word": "MATURE",
+      "clue": "develop and reach maturity"
+    },
+    "c": {
+      "word": "TEMPERATURE",
+      "clue": "the degree of hotness or coldness of a body or environment"
+    },
+    "accept": [
+      "TEMPERATURE"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 237,
+    "date": "2027-02-27",
+    "a": {
+      "word": "GIVE",
+      "clue": "cause to have, in the abstract sense or physical sense"
+    },
+    "b": {
+      "word": "ANOTHER",
+      "clue": "any of various alternatives"
+    },
+    "c": {
+      "word": "OVERHEATING",
+      "clue": "excessive heating"
+    },
+    "accept": [
+      "OVERHEATING"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 238,
+    "date": "2027-02-28",
+    "a": {
+      "word": "GREEN",
+      "clue": "of the color between blue and yellow in the color spectrum"
+    },
+    "b": {
+      "word": "EAT",
+      "clue": "take in solid food"
+    },
+    "c": {
+      "word": "GENERATE",
+      "clue": "bring into existence"
+    },
+    "accept": [
+      "GENERATE",
+      "TEENAGER"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 239,
+    "date": "2027-03-01",
+    "a": {
+      "word": "SORT",
+      "clue": "a category of things distinguished by some common characteristic or quality"
+    },
+    "b": {
+      "word": "FACE",
+      "clue": "the front of the human head from the forehead to the chin and ear to ear"
+    },
+    "c": {
+      "word": "FORECAST",
+      "clue": "predict in advance"
+    },
+    "accept": [
+      "FORECAST"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 240,
+    "date": "2027-03-02",
+    "a": {
+      "word": "HOT",
+      "clue": "used of physical heat"
+    },
+    "b": {
+      "word": "USING",
+      "clue": "an act that exploits or victimizes someone"
+    },
+    "c": {
+      "word": "SHOUTING",
+      "clue": "uttering a loud inarticulate cry as of pain or excitement"
+    },
+    "accept": [
+      "SHOUTING"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 241,
+    "date": "2027-03-03",
+    "a": {
+      "word": "DIE",
+      "clue": "pass from physical life and lose all bodily attributes and functions necessary to sustain life"
+    },
+    "b": {
+      "word": "SCREEN",
+      "clue": "a white or silvered surface where pictures can be projected for viewing"
+    },
+    "c": {
+      "word": "RESIDENCE",
+      "clue": "any address at which you dwell more than temporarily"
+    },
+    "accept": [
+      "RESIDENCE"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 242,
+    "date": "2027-03-04",
+    "a": {
+      "word": "WALL",
+      "clue": "an architectural partition with a height and length greater than its thickness"
+    },
+    "b": {
+      "word": "AFTER",
+      "clue": "happening at a time subsequent to a reference time"
+    },
+    "c": {
+      "word": "WATERFALL",
+      "clue": "a steep descent of the water of a river"
+    },
+    "accept": [
+      "WATERFALL"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 243,
+    "date": "2027-03-05",
+    "a": {
+      "word": "FAST",
+      "clue": "acting or moving or capable of acting or moving quickly"
+    },
+    "b": {
+      "word": "REWARD",
+      "clue": "a recompense for worthy acts or retribution for wrongdoing"
+    },
+    "c": {
+      "word": "AFTERWARDS",
+      "clue": "happening at a time subsequent to a reference time"
+    },
+    "accept": [
+      "AFTERWARDS"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 244,
+    "date": "2027-03-06",
+    "a": {
+      "word": "ROLE",
+      "clue": "the actions and activities assigned to or required or expected of a person or group"
+    },
+    "b": {
+      "word": "CABINET",
+      "clue": "a piece of furniture resembling a cupboard with doors and shelves and drawers"
+    },
+    "c": {
+      "word": "CELEBRATION",
+      "clue": "a joyful occasion for special festivities to mark some happy event"
+    },
+    "accept": [
+      "CELEBRATION"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 245,
+    "date": "2027-03-07",
+    "a": {
+      "word": "YET",
+      "clue": "up to the present time"
+    },
+    "b": {
+      "word": "CARGO",
+      "clue": "goods carried by a large vehicle"
+    },
+    "c": {
+      "word": "CATEGORY",
+      "clue": "a collection of things sharing a common attribute"
+    },
+    "accept": [
+      "CATEGORY"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 246,
+    "date": "2027-03-08",
+    "a": {
+      "word": "SENT",
+      "clue": "caused or enabled to go or be conveyed or transmitted"
+    },
+    "b": {
+      "word": "RIDE",
+      "clue": "sit and travel on the back of animal, usually while controlling its motions"
+    },
+    "c": {
+      "word": "RESIDENT",
+      "clue": "someone who lives at a particular place for a prolonged period or who was born there"
+    },
+    "accept": [
+      "RESIDENT"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 247,
+    "date": "2027-03-09",
+    "a": {
+      "word": "MEET",
+      "clue": "come together"
+    },
+    "b": {
+      "word": "MAIN",
+      "clue": "most important element"
+    },
+    "c": {
+      "word": "MEANTIME",
+      "clue": "during the intervening time"
+    },
+    "accept": [
+      "MEANTIME"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 248,
+    "date": "2027-03-10",
+    "a": {
+      "word": "TRUE",
+      "clue": "consistent with fact or reality"
+    },
+    "b": {
+      "word": "NOVEL",
+      "clue": "an extended fictional work in prose"
+    },
+    "c": {
+      "word": "VOLUNTEER",
+      "clue": "tell voluntarily"
+    },
+    "accept": [
+      "VOLUNTEER"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 249,
+    "date": "2027-03-11",
+    "a": {
+      "word": "POWER",
+      "clue": "possession of controlling influence"
+    },
+    "b": {
+      "word": "PARK",
+      "clue": "a large area of land preserved in its natural state as public property"
+    },
+    "c": {
+      "word": "PAPERWORK",
+      "clue": "work that involves handling papers: forms or letters or reports etc."
+    },
+    "accept": [
+      "PAPERWORK"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 250,
+    "date": "2027-03-12",
+    "a": {
+      "word": "ARTIST",
+      "clue": "a person whose creative work shows sensitivity and imagination"
+    },
+    "b": {
+      "word": "GAME",
+      "clue": "a contest with rules to determine a winner"
+    },
+    "c": {
+      "word": "MAGISTRATE",
+      "clue": "a lay judge or civil authority who administers the law"
+    },
+    "accept": [
+      "MAGISTRATE"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 251,
+    "date": "2027-03-13",
+    "a": {
+      "word": "PORT",
+      "clue": "a place where people and merchandise can enter or leave a country"
+    },
+    "b": {
+      "word": "COURSE",
+      "clue": "education imparted in a series of lessons or meetings"
+    },
+    "c": {
+      "word": "PROSECUTOR",
+      "clue": "a government official who conducts criminal prosecutions on behalf of the state"
+    },
+    "accept": [
+      "PROSECUTOR"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 252,
+    "date": "2027-03-14",
+    "a": {
+      "word": "EVEN",
+      "clue": "used as an intensive especially to indicate something unexpected"
+    },
+    "b": {
+      "word": "ROAD",
+      "clue": "an open way for travel or transportation"
+    },
+    "c": {
+      "word": "ENDEAVOR",
+      "clue": "a purposeful or industrious undertaking"
+    },
+    "accept": [
+      "ENDEAVOR"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 253,
+    "date": "2027-03-15",
+    "a": {
+      "word": "COME",
+      "clue": "move toward, travel toward something or somebody or approach something or somebody"
+    },
+    "b": {
+      "word": "BIND",
+      "clue": "stick to firmly"
+    },
+    "c": {
+      "word": "COMBINED",
+      "clue": "made or joined or united into one"
+    },
+    "accept": [
+      "COMBINED"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 254,
+    "date": "2027-03-16",
+    "a": {
+      "word": "ENTER",
+      "clue": "to come or go into"
+    },
+    "b": {
+      "word": "BUT",
+      "clue": "and nothing more"
+    },
+    "c": {
+      "word": "BRUNETTE",
+      "clue": "marked by dark or relatively dark pigmentation of hair or skin or eyes"
+    },
+    "accept": [
+      "BRUNETTE"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 255,
+    "date": "2027-03-17",
+    "a": {
+      "word": "FULL",
+      "clue": "containing as much or as many as is possible or normal"
+    },
+    "b": {
+      "word": "FIELD",
+      "clue": "a piece of land cleared of trees and usually enclosed"
+    },
+    "c": {
+      "word": "FULFILLED",
+      "clue": "completed to perfection"
+    },
+    "accept": [
+      "FULFILLED"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 256,
+    "date": "2027-03-18",
+    "a": {
+      "word": "GREEN",
+      "clue": "of the color between blue and yellow in the color spectrum"
+    },
+    "b": {
+      "word": "LADY",
+      "clue": "a polite name for any woman"
+    },
+    "c": {
+      "word": "LEGENDARY",
+      "clue": "so celebrated as to having taken on the nature of a legend"
+    },
+    "accept": [
+      "LEGENDARY"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 257,
+    "date": "2027-03-19",
+    "a": {
+      "word": "PRISON",
+      "clue": "a correctional institution where persons are confined while on trial or for punishment"
+    },
+    "b": {
+      "word": "SEMI",
+      "clue": "a trailer having wheels only in the rear"
+    },
+    "c": {
+      "word": "PERMISSION",
+      "clue": "approval to do something"
+    },
+    "accept": [
+      "IMPRESSION",
+      "PERMISSION"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 258,
+    "date": "2027-03-20",
+    "a": {
+      "word": "TOURISM",
+      "clue": "the business of providing services to tourists"
+    },
+    "b": {
+      "word": "YES",
+      "clue": "an affirmative"
+    },
+    "c": {
+      "word": "MYSTERIOUS",
+      "clue": "of an obscure nature"
+    },
+    "accept": [
+      "MYSTERIOUS"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 259,
+    "date": "2027-03-21",
+    "a": {
+      "word": "LIFE",
+      "clue": "a characteristic state or mode of living"
+    },
+    "b": {
+      "word": "BASE",
+      "clue": "use as a basis for"
+    },
+    "c": {
+      "word": "FEASIBLE",
+      "clue": "capable of being done with means at hand and circumstances as they are"
+    },
+    "accept": [
+      "FEASIBLE"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 260,
+    "date": "2027-03-22",
+    "a": {
+      "word": "GRIM",
+      "clue": "not to be placated or appeased or moved by entreaty"
+    },
+    "b": {
+      "word": "AREA",
+      "clue": "a particular geographical region of indefinite boundary"
+    },
+    "c": {
+      "word": "MARRIAGE",
+      "clue": "the state of being a married couple voluntarily joined for life"
+    },
+    "accept": [
+      "MARRIAGE"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 261,
+    "date": "2027-03-23",
+    "a": {
+      "word": "SHIT",
+      "clue": "obscene words for unacceptable behavior"
+    },
+    "b": {
+      "word": "YEAR",
+      "clue": "a period of time containing 365 days"
+    },
+    "c": {
+      "word": "HYSTERIA",
+      "clue": "excessive or uncontrollable fear"
+    },
+    "accept": [
+      "HYSTERIA"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 262,
+    "date": "2027-03-24",
+    "a": {
+      "word": "LESS",
+      "clue": "used to form the comparative of some adjectives and adverbs"
+    },
+    "b": {
+      "word": "HABIT",
+      "clue": "an established custom"
+    },
+    "c": {
+      "word": "ESTABLISH",
+      "clue": "set up or found"
+    },
+    "accept": [
+      "ESTABLISH"
+    ],
+    "difficulty": 4
+  },
+  {
+    "day": 263,
+    "date": "2027-03-25",
+    "a": {
+      "word": "MIRROR",
+      "clue": "polished surface that forms images by reflecting light"
+    },
+    "b": {
+      "word": "SET",
+      "clue": "put into a certain place or abstract location"
+    },
+    "c": {
+      "word": "TERRORISM",
+      "clue": "the calculated use of violence against civilians in order to attain goals that are political or religious or…"
+    },
+    "accept": [
+      "TERRORISM"
+    ],
+    "difficulty": 3
+  },
+  {
+    "day": 264,
+    "date": "2027-03-26",
+    "a": {
+      "word": "PRETEND",
+      "clue": "make believe with the intent to deceive"
+    },
+    "b": {
+      "word": "ATM",
+      "clue": "a means of digital communications that is capable of very high speeds"
+    },
+    "c": {
+      "word": "DEPARTMENT",
+      "clue": "a specialized division of a large organization"
+    },
+    "accept": [
+      "DEPARTMENT"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 265,
+    "date": "2027-03-27",
+    "a": {
+      "word": "ONLY",
+      "clue": "and nothing more"
+    },
+    "b": {
+      "word": "VIRTUAL",
+      "clue": "being actually such in almost every respect"
+    },
+    "c": {
+      "word": "VOLUNTARILY",
+      "clue": "out of your own free will"
+    },
+    "accept": [
+      "VOLUNTARILY"
+    ],
+    "difficulty": 5
+  },
+  {
+    "day": 266,
+    "date": "2027-03-28",
+    "a": {
+      "word": "LENS",
+      "clue": "a transparent optical device used to converge or diverge transmitted light and to form images"
+    },
+    "b": {
+      "word": "MEET",
+      "clue": "come together"
+    },
+    "c": {
+      "word": "ELEMENTS",
+      "clue": "violent or severe weather"
+    },
+    "accept": [
+      "ELEMENTS"
+    ],
+    "difficulty": 2
+  },
+  {
+    "day": 267,
+    "date": "2027-03-29",
+    "a": {
+      "word": "HEAR",
+      "clue": "perceive via the auditory sense"
+    },
+    "b": {
+      "word": "DRAW",
+      "clue": "cause to move by pulling"
+    },
+    "c": {
+      "word": "HARDWARE",
+      "clue": "major items of military weaponry"
+    },
+    "accept": [
+      "HARDWARE"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 268,
+    "date": "2027-03-30",
+    "a": {
+      "word": "OLD",
+      "clue": "having lived for a relatively long time or attained a specific age"
+    },
+    "b": {
+      "word": "AGAIN",
+      "clue": "anew"
+    },
+    "c": {
+      "word": "DIAGONAL",
+      "clue": "connecting two nonadjacent corners of a plane figure or any two corners of a solid that are not in the same face"
+    },
+    "accept": [
+      "DIAGONAL"
+    ],
+    "difficulty": 1
+  },
+  {
+    "day": 269,
+    "date": "2027-03-31",
+    "a": {
+      "word": "NOTE",
+      "clue": "make mention of"
+    },
+    "b": {
+      "word": "TITAN",
+      "clue": "a person of exceptional importance and reputation"
+    },
+    "c": {
+      "word": "ATTENTION",
+      "clue": "the process whereby a person concentrates on some features of the environment to the exclusion of others"
+    },
+    "accept": [
+      "ATTENTION"
+    ],
+    "difficulty": 4
   }
 ];
