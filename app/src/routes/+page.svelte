@@ -15,9 +15,11 @@
     msUntilLocalMidnight
   } from '$lib/platform/days.js';
   import { loadDay as loadRecord, saveDay } from '$lib/platform/storage.js';
+  import { shareResult } from '$lib/platform/share.js';
   import { makeTimer, fmtTime } from '$lib/platform/timer.js';
   import { submitStart, submitFinish, fetchAgg, statsEnabled } from '$lib/platform/api.js';
   import { applyUnlockFromUrl } from '$lib/platform/unlock.js';
+  import { waitFirstSync } from '$lib/platform/account.js';
   import AnimatedLogo from '$lib/AnimatedLogo.svelte';
 
   let dayIdx = $state(0);
@@ -44,12 +46,35 @@
     }
   }
 
+  // Accounts: a sync that lands after the page rendered (slow network, first
+  // sign-in) re-reads the shown day, unless the player is mid-game.
+  function onSynced(e) {
+    if (e.detail?.game !== GAME.id) return;
+    if (view === 'home') {
+      if (!e.detail.changed.includes(homeIdx)) return;
+      const rec = loadRecord(homeIdx);
+      homeStatus = rec.finished ? 'done' : rec.started ? 'progress' : 'new';
+      return;
+    }
+    if (!e.detail.changed.includes(dayIdx)) return;
+    if (view !== 'intro' && view !== 'end') return;
+    record = loadRecord(dayIdx);
+    if (record.finished && view !== 'end') {
+      timer?.destroy();
+      timer = makeTimer(record.elapsedMs || 0);
+      view = 'end';
+    }
+  }
+  if (typeof window !== 'undefined') window.addEventListener('acct:synced', onSynced);
+
   // Resolve the current URL into a view. Runs on first mount AND on every
   // client-side navigation (afterNavigate), because landing ⇄ puzzle share the
   // same route (only ?day changes) — SvelteKit does NOT remount then, so relying
   // on onMount alone would leave the page stuck on the previous view.
-  function applyRoute() {
+  let routeGen = 0;
+  async function applyRoute() {
     teardown();
+    const gen = ++routeGen;
     activeMark = -1;
     shared = '';
     showPuzzle = false;
@@ -59,6 +84,10 @@
     isFuture = false;
 
     const unlocked = applyUnlockFromUrl();
+    // Accounts (feature on + signed in): wait up to 1.5 s for the first sync so
+    // another device's progress shows; no-op when ACCOUNTS_API is ''.
+    await waitFirstSync(GAME.id, 1500);
+    if (gen !== routeGen) return; // a newer navigation took over
     const params = new URLSearchParams(location.search);
     const requested = params.get('day');
 
@@ -110,7 +139,10 @@
   }
 
   afterNavigate(() => applyRoute());
-  onDestroy(teardown);
+  onDestroy(() => {
+    teardown();
+    if (typeof window !== 'undefined') window.removeEventListener('acct:synced', onSynced);
+  });
 
   function persist() {
     saveDay(dayIdx, record);
@@ -231,66 +263,21 @@
   let shared = $state('');
   let showPuzzle = $state(false); // end screen: preview the solved puzzle
 
-  // Last-resort copy for desktop browsers without navigator.share and without a
-  // secure-context clipboard (http/file://, older browsers). Uses a hidden
-  // textarea + execCommand('copy'), which works from a user gesture almost
-  // everywhere.
-  function legacyCopy(text) {
-    try {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.setAttribute('readonly', '');
-      ta.style.position = 'fixed';
-      ta.style.top = '-1000px';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      ta.setSelectionRange(0, text.length);
-      const ok = document.execCommand('copy');
-      document.body.removeChild(ta);
-      return ok;
-    } catch (e) {
-      return false;
-    }
-  }
+  let shareFallback = $state(''); // shown when no copy route worked (in-app browsers)
 
-  function flashCopied() {
-    shared = 'Copied!';
-    setTimeout(() => (shared = ''), 2000);
-  }
-
+  // Phones: native share sheet; desktop: clipboard (platform/share.js).
   async function share() {
     const text = shareText();
-
-    // Native share sheet (mainly mobile, some desktop browsers).
-    if (navigator.share) {
-      try {
-        await navigator.share({ text });
-        shared = '';
-        return;
-      } catch (e) {
-        // User cancelled the share sheet on purpose — do nothing, don't copy.
-        if (e && e.name === 'AbortError') return;
-        // Any other failure: fall through to clipboard copy below.
-      }
-    }
-
-    // Secure-context clipboard API.
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      try {
-        await navigator.clipboard.writeText(text);
-        flashCopied();
-        return;
-      } catch (e) {
-        /* fall through to legacy copy */
-      }
-    }
-
-    // Last resort for http/file:// and older desktop browsers.
-    if (legacyCopy(text)) {
-      flashCopied();
+    shareFallback = '';
+    const how = await shareResult(text);
+    if (how === 'copied') {
+      shared = 'Copied!';
+      setTimeout(() => (shared = ''), 2000);
+    } else if (how === 'failed') {
+      shared = 'Copy the result below:';
+      shareFallback = text;
     } else {
-      shared = 'Copy failed';
+      shared = '';
     }
   }
 </script>
@@ -445,6 +432,16 @@
         <a class="ghost" href="{base}/archive">Archive →</a>
       </div>
       {#if shared}<p class="copied">{shared}</p>{/if}
+      {#if shareFallback}
+        <textarea
+          class="share-fallback"
+          readonly
+          rows="5"
+          value={shareFallback}
+          onfocus={(e) => e.currentTarget.select()}
+          onclick={(e) => e.currentTarget.select()}
+        ></textarea>
+      {/if}
 
       {#if showPuzzle}
         <div class="preview">
@@ -767,6 +764,22 @@
     color: var(--good);
     font-size: 14px;
     margin: 8px 0 0;
+  }
+  .share-fallback {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 6px auto 0;
+    padding: 8px;
+    box-sizing: border-box;
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.4;
+    color: inherit;
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+    resize: none;
   }
   .nextgame {
     color: var(--muted);

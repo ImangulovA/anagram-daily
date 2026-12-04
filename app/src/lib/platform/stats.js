@@ -6,7 +6,8 @@
 // ---------------------------------------------------------------------------
 import { GAME } from '../game/index.js';
 import { loadAll } from './storage.js';
-import { currentDay } from './days.js';
+import { todayIndex } from './days.js';
+import { computeStreak } from './streak.js';
 
 export function computeStats(now = new Date()) {
   if (typeof localStorage === 'undefined') return null; // SSR / prerender
@@ -23,7 +24,8 @@ export function computeStats(now = new Date()) {
       finished: !!r.finished,
       live: r.live === true,
       ms: r.elapsedMs || 0,
-      score: r.finished ? scoreSafe(r.result) : null
+      score: r.finished ? scoreSafe(r.result) : null,
+      doneIdx: r.finished ? doneDay(r, idx) : null
     };
   }
 
@@ -34,27 +36,11 @@ export function computeStats(now = new Date()) {
     .filter((e) => e.finished)
     .map((e) => e.idx)
     .sort((a, b) => a - b);
-  const finishedSet = new Set(finishedIdx);
-
-  // longest run of consecutive finished day indexes
-  let maxStreak = 0;
-  let run = 0;
-  let prev = null;
-  for (const idx of finishedIdx) {
-    run = prev !== null && idx === prev + 1 ? run + 1 : 1;
-    if (run > maxStreak) maxStreak = run;
-    prev = idx;
-  }
-
-  // current streak: count back from today (grace: if today isn't finished yet,
-  // anchor on yesterday so the streak survives until a full day is missed).
-  const cur = currentDay(now);
-  let anchorIdx = finishedSet.has(cur) ? cur : cur - 1;
-  let currentStreak = 0;
-  while (finishedSet.has(anchorIdx)) {
-    currentStreak += 1;
-    anchorIdx -= 1;
-  }
+  // Streak rule lives in streak.js (one function for every game and, later,
+  // for server-side history): finished on its date or the next one, local days.
+  const streak = computeStreak(Object.values(entries), todayIndex(now), GAME.dayIndexes());
+  const currentStreak = streak.current;
+  const maxStreak = streak.max;
 
   const fin = finishedIdx.map((i) => entries[i]);
   const times = fin.map((e) => e.ms).filter((m) => m > 0);
@@ -71,6 +57,7 @@ export function computeStats(now = new Date()) {
     later: fin.length - liveCount,
     currentStreak,
     maxStreak,
+    streakDays: streak.counted,
     avgMs: times.length ? sum(times) / times.length : 0,
     bestMs: times.length ? Math.min(...times) : 0,
     scored: scores.length > 0,
@@ -82,6 +69,13 @@ export function computeStats(now = new Date()) {
     startedIdx,
     finishedIdx
   };
+}
+
+// Local day index the record was finished on. Old records without finishedAt
+// fall back to the `live` flag (started on its own date).
+function doneDay(r, idx) {
+  if (typeof r.finishedAt === 'number') return todayIndex(new Date(r.finishedAt));
+  return r.live ? idx : null;
 }
 
 function scoreSafe(result) {

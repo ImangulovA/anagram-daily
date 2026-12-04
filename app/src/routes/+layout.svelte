@@ -6,6 +6,7 @@
   import { base } from '$app/paths';
   import { page } from '$app/stores';
   import { GAME } from '$lib/game/index.js';
+  import AccountButton from '$lib/platform/AccountButton.svelte';
   import AnimatedLogo from '$lib/AnimatedLogo.svelte';
 
   let { children } = $props();
@@ -45,6 +46,7 @@
     <button class="themebtn" onclick={toggle} aria-label="Toggle theme">
       {theme === 'light' ? '🌙' : '☀️'}
     </button>
+    <AccountButton />
   </nav>
 </header>
 
