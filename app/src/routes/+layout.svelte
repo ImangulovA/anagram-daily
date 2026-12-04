@@ -39,7 +39,7 @@
 <header>
   <span class="logo-slot"><AnimatedLogo /></span>
   <nav>
-    <a class="hub" href="https://imangulova.github.io/games/">◂ All games</a>
+    <a class="hub" href="https://imangulov.uk/">◂ All games</a>
     <a href="{base}/archive">Archive</a>
     <a href="{base}/stats">Stats</a>
     <button class="themebtn" onclick={toggle} aria-label="Toggle theme">
@@ -63,7 +63,7 @@
   <span class="foot-links">
     <a href="https://www.linkedin.com/in/imangulov" target="_blank" rel="noopener">LI</a>
     <span class="dot">·</span>
-    <a href="https://imangulova.github.io/" target="_blank" rel="noopener">GH</a>
+    <a href="https://imangulov.uk/me/" target="_blank" rel="noopener">GH</a>
   </span>
 </footer>
 

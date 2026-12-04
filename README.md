@@ -9,7 +9,7 @@ Built as a fork of [`daily_github_game`](https://github.com/ImangulovA/daily_git
 so it shares the header/footer, theme, archive, stats, and global-stats plumbing
 with the other daily games (Train Tracks, Battleships).
 
-Live: https://imangulova.github.io/anagram-daily/ · All games: https://imangulova.github.io/games/
+Live: https://imangulov.uk/anagram-daily/ · All games: https://imangulov.uk/
 
 ## How to play
 
