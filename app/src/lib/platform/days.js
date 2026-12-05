@@ -18,7 +18,9 @@ function anchor() {
 
 // Local-midnight Date for a given day index.
 export function dateForDay(idx, base = anchor()) {
-  return new Date(base.getTime() + idx * MS_PER_DAY);
+  // Calendar arithmetic, not idx*24h: after a DST switch a day is 23 or 25 h
+  // long and the ms sum lands at 23:00 of the previous date (bug s-dq2).
+  return new Date(base.getFullYear(), base.getMonth(), base.getDate() + idx);
 }
 
 // Today's day index (floored to local midnight to avoid DST drift).
