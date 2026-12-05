@@ -43,7 +43,9 @@
     locked = anyLocked;
 
     const first = dateForDay(idxs[0]);
-    const last = dateForDay(idxs[idxs.length - 1]);
+    // Without author mode, stop at the current month: no wall of locked future months.
+    const lastIdx = unlocked ? idxs[idxs.length - 1] : Math.min(idxs[idxs.length - 1], Math.max(today, idxs[0]));
+    const last = dateForDay(lastIdx);
     const out = [];
     let y = first.getFullYear();
     let m = first.getMonth();
@@ -60,7 +62,7 @@
       const weeks = [];
       for (let i = 0; i < cells.length; i += 7) weeks.push(cells.slice(i, i + 7));
       out.push({
-        label: firstOfMonth.toLocaleDateString(undefined, { month: 'long', year: 'numeric' }),
+        label: firstOfMonth.toLocaleDateString('en-US', { month: 'long', year: 'numeric' }),
         weeks
       });
       m++;
