@@ -114,7 +114,8 @@ function setUser(user) {
     }
     const name = user.name || '';
     const initial = user.initial || (name.trim()[0] || '?').toUpperCase();
-    lsSet(USER_KEY, JSON.stringify({ id: user.id, name, initial }));
+    // admin: the site owner (games-accounts src/admin.js); unlock.js opens future days.
+    lsSet(USER_KEY, JSON.stringify({ id: user.id, name, initial, ...(user.admin ? { admin: true } : {}) }));
   } else {
     lsDel(USER_KEY);
   }
