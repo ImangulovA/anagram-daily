@@ -15,6 +15,7 @@
   import { isUnlocked } from '$lib/platform/unlock.js';
   import { fmtTime } from '$lib/platform/timer.js';
   import { resultsEnabled, fetchResults, submitResult, rowName } from '$lib/platform/results.js';
+  import { cachedUser, onUserChange } from '$lib/platform/account.js';
 
   // Text RU by default, EN when GAME.lang === 'en' (as in AccountButton).
   const EN = GAME.lang === 'en';
@@ -24,7 +25,7 @@
         off: 'The leaderboard is not connected yet.',
         locked: "Today's leaderboard opens once you finish today's puzzle.", playBtn: 'Play',
         error: 'Could not load the leaderboard. Try again later.', who: 'Who to show',
-        all: 'All', users: 'Signed in', anon: 'Anonymous', loading: 'Loading…',
+        all: 'All', friends: 'Friends', users: 'Signed in', anon: 'Anonymous', loading: 'Loading…',
         empty: 'Nobody has played this day yet.', emptyFilter: 'Nothing here yet.',
         players: 'Players', shown: 'shown', player: 'Player', time: 'Time', more: 'Show more',
         you: 'You', gaveUp: 'gave up', archive: 'from archive', locale: 'en-US'
@@ -34,16 +35,21 @@
         off: 'Таблица результатов пока не подключена.',
         locked: 'Таблица сегодняшнего выпуска откроется, когда вы его решите.', playBtn: 'Играть',
         error: 'Не удалось загрузить таблицу. Попробуйте позже.', who: 'Кого показывать',
-        all: 'Все', users: 'Вошедшие', anon: 'Анонимы', loading: 'Загрузка…',
+        all: 'Все', friends: 'Друзья', users: 'Вошедшие', anon: 'Анонимы', loading: 'Загрузка…',
         empty: 'В этот день ещё никто не играл.', emptyFilter: 'Здесь пока пусто.',
         players: 'Игроков', shown: 'показано', player: 'Игрок', time: 'Время', more: 'Показать ещё',
         you: 'Вы', gaveUp: 'сдался', archive: 'из архива', locale: 'ru-RU'
       };
-  const FILTERS = [
+  // «Друзья» (friends + me, TODO B5) only for a signed-in player: the API answers 401 otherwise.
+  let signedIn = $state(!!cachedUser());
+  const FILTERS = $derived([
     ['all', T.all],
+    ...(signedIn ? [['friends', T.friends]] : []),
     ['users', T.users],
     ['anon', T.anon]
-  ];
+  ]);
+  // Public profile page on the hub (imangulov.uk/u/); only rows with a pid have one.
+  const profileUrl = (pid) => `https://imangulov.uk/u/?id=${encodeURIComponent(pid)}${EN ? '&lang=en' : ''}`;
 
   let days = $state([]);
   let day = $state(null);
@@ -76,6 +82,10 @@
     const today = todayIndex();
     day = q !== null && days.includes(q) ? q : days.includes(today) ? today : days.at(-1) ?? null;
     load();
+    return onUserChange((u) => {
+      signedIn = !!u;
+      if (!u && filter === 'friends') setFilter('all');
+    });
   });
 
   async function load() {
@@ -192,7 +202,7 @@
   <tr class:me={r.me} class:gave={r.outcome === 'gave_up'}>
     <td class="num">{r.place ?? '—'}</td>
     <td class="name">
-      <span class:anon={r.anon}>{rowName(r)}</span>
+      {#if r.pid}<a class="who" href={profileUrl(r.pid)}>{rowName(r)}</a>{:else}<span class:anon={r.anon}>{rowName(r)}</span>{/if}
       {#if r.me}<span class="badge">{T.you}</span>{/if}
       {#if r.outcome === 'gave_up'}<span class="tag">{T.gaveUp}</span>{/if}
       {#if r.archive}<span class="tag">{T.archive}</span>{/if}
@@ -204,6 +214,14 @@
 {/snippet}
 
 <style>
+  .who {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 2px solid var(--accent-2, var(--accent));
+  }
+  .who:hover {
+    border-bottom-color: var(--ink);
+  }
   .head {
     display: flex;
     align-items: center;

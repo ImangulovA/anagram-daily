@@ -95,7 +95,7 @@ export async function submitResult(day, record) {
   }
 }
 
-// GET one page of the table. opts: {offset, filter: 'all'|'users'|'anon'}.
+// GET one page of the table. opts: {offset, filter: 'all'|'friends'|'users'|'anon'}.
 // Returns the server JSON ({total, players, next, rows, me}) or null.
 export async function fetchResults(day, { offset = 0, filter = 'all' } = {}) {
   if (!resultsEnabled() || typeof fetch === 'undefined') return null;
