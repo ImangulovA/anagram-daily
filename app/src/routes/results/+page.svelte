@@ -37,7 +37,7 @@
         all: 'Все', users: 'Вошедшие', anon: 'Анонимы', loading: 'Загрузка…',
         empty: 'В этот день ещё никто не играл.', emptyFilter: 'Здесь пока пусто.',
         players: 'Игроков', shown: 'показано', player: 'Игрок', time: 'Время', more: 'Показать ещё',
-        you: 'Вы', gaveUp: 'сдался', archive: 'из архива', locale: undefined
+        you: 'Вы', gaveUp: 'сдался', archive: 'из архива', locale: 'ru-RU'
       };
   const FILTERS = [
     ['all', T.all],
@@ -125,7 +125,7 @@
   <button class="nav" disabled={prevDay === null} onclick={() => go(prevDay)} aria-label={T.prev}>←</button>
   <div class="title">
     <h1>{T.title}</h1>
-    {#if day !== null}<p class="sub">{EN ? '#' : '№'}{day} · {fmtDate(day, T.locale)}</p>{/if}
+    {#if day !== null}<p class="sub">{EN ? '#' : '№'}{day} · {fmtDate(day, T.locale).replace(/\s*г\.$/, '')}</p>{/if}
   </div>
   <button class="nav" disabled={nextDay === null} onclick={() => go(nextDay)} aria-label={T.next}>→</button>
 </div>
