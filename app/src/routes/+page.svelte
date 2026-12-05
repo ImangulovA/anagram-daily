@@ -16,6 +16,7 @@
   } from '$lib/platform/days.js';
   import { loadDay as loadRecord, saveDay } from '$lib/platform/storage.js';
   import { shareResult } from '$lib/platform/share.js';
+  import AcctPrompt from '$lib/platform/AcctPrompt.svelte';
   import { makeTimer, fmtTime } from '$lib/platform/timer.js';
   import { submitStart, submitFinish, fetchAgg, statsEnabled } from '$lib/platform/api.js';
   import { applyUnlockFromUrl } from '$lib/platform/unlock.js';
@@ -483,6 +484,8 @@
           />
         </div>
       {/if}
+
+      <AcctPrompt />
 
       <p class="nextgame">Next puzzle in {untilMidnight}</p>
     </div>

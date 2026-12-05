@@ -13,6 +13,7 @@
     signOut,
     accountUrl
   } from './account.js';
+  import { OPEN_SIGNIN_EVENT } from './prompt.js';
 
   const EN = GAME.lang === 'en';
   const T = EN
@@ -32,6 +33,7 @@
         why: 'Keeps your history and streaks on every device.',
         as: 'Signed in as',
         cabinet: 'My account',
+        friends: 'Friends',
         out: 'Sign out',
         close: 'Close'
       }
@@ -51,6 +53,7 @@
         why: 'История и серии сохранятся на всех ваших устройствах.',
         as: 'Вошли как',
         cabinet: 'Личный кабинет',
+        friends: 'Друзья',
         out: 'Выйти',
         close: 'Закрыть'
       };
@@ -76,10 +79,20 @@
     const onKey = (e) => {
       if (e.key === 'Escape') open = false;
     };
+    // The end-screen sign-in prompt (AcctPrompt) asks us to open the sheet. Deferred:
+    // the same click would otherwise reach onDoc and close it again.
+    const onAsk = () =>
+      setTimeout(() => {
+        if (user) return;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        open = true;
+      }, 0);
+    window.addEventListener(OPEN_SIGNIN_EVENT, onAsk);
     document.addEventListener('click', onDoc);
     document.addEventListener('keydown', onKey);
     return () => {
       off();
+      window.removeEventListener(OPEN_SIGNIN_EVENT, onAsk);
       document.removeEventListener('click', onDoc);
       document.removeEventListener('keydown', onKey);
     };
@@ -127,6 +140,9 @@
         <div class="sheet menu" role="menu">
           <div class="who">{T.as} <strong>{user.name}</strong></div>
           <a class="item" role="menuitem" href={accountUrl()}>{T.cabinet}</a>
+          <a class="item" role="menuitem" href={accountUrl().replace('/account/', '/friends/') + (EN ? '?lang=en' : '')}
+            >{T.friends}</a
+          >
           <button class="item" role="menuitem" onclick={doSignOut}>{T.out}</button>
         </div>
       {/if}
