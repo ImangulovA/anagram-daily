@@ -23,6 +23,10 @@
         email: 'you@example.com',
         send: 'Send link',
         sent: 'Check your inbox: we sent a sign-in link to',
+        sentHint: 'It should arrive within a minute. Nothing? Check your spam folder. The link works for 15 minutes.',
+        resend: 'Send again',
+        resent: 'Sent again.',
+        other: 'Use another address',
         failed: 'Could not send. Try again later.',
         bad: 'Enter an email address',
         why: 'Keeps your history and streaks on every device.',
@@ -38,6 +42,10 @@
         email: 'вы@example.com',
         send: 'Прислать ссылку',
         sent: 'Проверьте почту: мы отправили ссылку для входа на',
+        sentHint: 'Письмо придёт в течение минуты. Нет письма? Загляните в «Спам». Ссылка действует 15 минут.',
+        resend: 'Отправить ещё раз',
+        resent: 'Отправили ещё раз.',
+        other: 'Другой адрес',
         failed: 'Не получилось отправить. Попробуйте позже.',
         bad: 'Введите адрес почты',
         why: 'История и серии сохранятся на всех ваших устройствах.',
@@ -53,6 +61,8 @@
   let email = $state('');
   let status = $state(''); // '' | sending | sent | failed | bad
   let sentTo = $state('');
+  let resending = $state(false);
+  let resent = $state(false);
   let root;
 
   onMount(() => {
@@ -60,7 +70,8 @@
     const off = onUserChange((u) => (user = u));
     startup(GAME.id);
     const onDoc = (e) => {
-      if (open && root && !root.contains(e.target)) open = false;
+      // composedPath: a re-render may have removed the clicked node already
+      if (open && root && !e.composedPath().includes(root)) open = false;
     };
     const onKey = (e) => {
       if (e.key === 'Escape') open = false;
@@ -82,9 +93,18 @@
       return;
     }
     status = 'sending';
-    const ok = await signInEmail(v);
+    const ok = await signInEmail(v, { lang: EN ? 'en' : 'ru' });
     sentTo = v;
+    resent = false;
     status = ok ? 'sent' : 'failed';
+  }
+
+  async function resend() {
+    resending = true;
+    const ok = await signInEmail(sentTo, { lang: EN ? 'en' : 'ru' });
+    resending = false;
+    resent = ok;
+    if (!ok) status = 'failed';
   }
 
   async function doSignOut() {
@@ -121,6 +141,11 @@
           <div class="or">{T.or}</div>
           {#if status === 'sent'}
             <p class="ok">{T.sent} <strong>{sentTo}</strong></p>
+            <p class="why">{resent ? T.resent + ' ' : ''}{T.sentHint}</p>
+            <div class="row">
+              <button class="btn" type="button" disabled={resending} onclick={resend}>{T.resend}</button>
+              <button class="link" type="button" onclick={() => ((status = ''), (resent = false))}>{T.other}</button>
+            </div>
           {:else}
             <form onsubmit={sendLink}>
               <input
@@ -260,6 +285,23 @@
   .btn:disabled {
     opacity: 0.6;
     cursor: default;
+  }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+  }
+  .link {
+    background: none;
+    border: 0;
+    padding: 4px 0;
+    cursor: pointer;
+    font: 600 14px var(--sans);
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
   }
   .ok,
   .err {

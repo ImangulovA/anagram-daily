@@ -170,10 +170,10 @@ export function signInGoogle({ returnUrl = here(), link = false } = {}) {
 }
 
 // Magic link. The Worker always answers {ok:true} (no account enumeration).
-export async function signInEmail(email, { returnUrl = here() } = {}) {
+export async function signInEmail(email, { returnUrl = here(), lang } = {}) {
   if (!API) return false;
   try {
-    const r = await call('/auth/email/start', { method: 'POST', body: { email, return: returnUrl } });
+    const r = await call('/auth/email/start', { method: 'POST', body: lang ? { email, return: returnUrl, lang } : { email, return: returnUrl } });
     return r.ok;
   } catch (e) {
     return false;
