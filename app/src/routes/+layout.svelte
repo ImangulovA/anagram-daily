@@ -7,6 +7,7 @@
   import { page } from '$app/stores';
   import { GAME } from '$lib/game/index.js';
   import AccountButton from '$lib/platform/AccountButton.svelte';
+  import { ACCOUNTS_API } from '$lib/config.js';
   import AnimatedLogo from '$lib/AnimatedLogo.svelte';
 
   let { children } = $props();
@@ -42,6 +43,7 @@
   <nav>
     <a class="hub" href="https://imangulov.uk/">◂ All games</a>
     <a href="{base}/archive">Archive</a>
+    {#if ACCOUNTS_API}<a href="{base}/results">Leaderboard</a>{/if}
     <a href="{base}/stats">Stats</a>
     <button class="themebtn" onclick={toggle} aria-label="Toggle theme">
       {theme === 'light' ? '🌙' : '☀️'}
